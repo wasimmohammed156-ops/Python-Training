@@ -1,0 +1,6 @@
+a=int(input("Enter a"))
+b=int(input("Enter b"))
+total=a+b
+print("Total:"total)
+print("Maximum:"max(a,b))
+print("Minimum:"min(a,b))
