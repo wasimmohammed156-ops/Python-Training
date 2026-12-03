@@ -1,0 +1,15 @@
+acc_bal=float(input())
+w_amt=float(input())
+if w_amt>0:
+  if w_amt%100 == 0:
+    if w_amt < acc_bal:
+      if acc_bal - w_amt >= 1000:
+        print(f"Remaining Balance: {acc_bal - w_amt:.0f}")
+      else:
+        print("Minimum balance of Rs. 1000 must be maintained")
+    else:
+      print("Insufficient balance")
+  else:
+    print("Withdrawal amount must be a multiple of 100")
+else:
+  print("Invalid withdrawal amount")
