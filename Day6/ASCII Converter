@@ -1,0 +1,13 @@
+t = int(input())
+for i in range(1,t+1):
+    op = input()
+    s = input()
+    if op == "ENCODE":
+        for ch in s:
+            print(ord(ch), end=" ")
+        print()
+    else:
+        a = s.split()
+        for x in a:
+            print(chr(int(x)), end="")
+        print()
