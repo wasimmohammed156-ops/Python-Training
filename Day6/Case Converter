@@ -2,3 +2,14 @@ n=input()
 print(n.upper())
 print(n.lower())
 print(n.title())
+without using func for uppercase
+s = input()
+res = ""
+for ch in s:
+    asciich = ord(ch)
+    if asciich >= 97 and asciich <= 122:
+        asciich = asciich - 32
+        res = res + chr(asciich)
+    else:
+        res = res + ch
+print(res)
