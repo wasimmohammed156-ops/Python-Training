@@ -1,3 +1,16 @@
 t=input()
 s=input()
 print("YES" if s in t else "NO")
+(without using in operator)
+t=input()
+s=input()
+found=False
+for index in range(len(t)-len(s)+1):
+  if t[index:index+len(s)]==s:
+    found=True
+    break
+  
+if found:
+  print("YES")
+else:
+  print("NO")
