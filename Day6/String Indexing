@@ -1,0 +1,6 @@
+n=input()
+l=len(n)
+mid=l//2
+print(n[0],end=" ")
+print(n[mid],end=" ")
+print(n[-1])
