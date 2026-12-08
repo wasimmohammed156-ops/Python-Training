@@ -1,0 +1,12 @@
+n = input()
+max_count = 0
+answer = 0
+for i in range(10):
+    count = 0
+    for j in n:
+        if int(j) == i:
+            count += 1
+    if count > max_count:
+        max_count = count
+        answer = i
+print(answer)
