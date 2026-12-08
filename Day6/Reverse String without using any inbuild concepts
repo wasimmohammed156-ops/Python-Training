@@ -1,0 +1,5 @@
+n=input()
+revstr=""
+for c in n:
+  revstr=c+revstr
+print(revstr)
