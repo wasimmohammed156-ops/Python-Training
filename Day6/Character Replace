@@ -1,0 +1,5 @@
+n=input()
+ch=input()
+s=input()
+print(n.replace(ch,s))
+  
