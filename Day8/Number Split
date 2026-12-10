@@ -1,0 +1,6 @@
+n=int(input())
+l=list(map(int,input().split()))
+p=[x for x in l if x>0]
+n=[x for x in l if x<0]
+print(*p)
+print(*n)
