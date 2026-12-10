@@ -1,0 +1,6 @@
+n=int(input())
+l=list(map(int,input().split()))
+rev=[]
+for c in l:
+  rev=[c]+rev 
+print(*rev)
