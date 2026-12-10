@@ -1,0 +1,14 @@
+n = int(input())
+l = list(map(int, input().split()))
+maxval = l[0]
+secmax = -1
+for i in range(1, n):
+    if l[i] > maxval:
+        secmax = maxval
+        maxval = l[i]
+    elif l[i] > secmax and l[i] != maxval:
+        secmax = l[i]
+if secmax == -1:
+    print("NONE")
+else:
+    print(secmax)
