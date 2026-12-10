@@ -1,0 +1,17 @@
+battery = 30
+n = int(input())
+commands = input().split()
+for i in range(n):
+    if commands[i] == 'C':
+        battery += 10
+        if battery > 100:
+            battery = 100
+    elif commands[i] == 'U':
+        battery -= 15
+        if battery < 0:
+            battery = 0
+    elif commands[i] == 'S':
+        break
+    if battery == 100:
+        break
+print("Final Battery:", str(battery) + "%")
