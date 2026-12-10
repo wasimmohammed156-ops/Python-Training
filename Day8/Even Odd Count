@@ -1,0 +1,6 @@
+s=int(input())
+l=list(map(int,input().split()))
+e=[x for x in l if x%2==0]
+o=[x for x in l if x%2!=0]
+print(len(e),end=" ")
+print(len(o))
