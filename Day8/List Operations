@@ -1,0 +1,10 @@
+s = int(input())
+l = list(map(int, input().split()))
+a = int(input())
+i, p = map(int, input().split())
+r = int(input())
+l.append(a)
+l.insert(p,i)
+l.remove(r)
+for i in l:
+  print(i,end=" ")
