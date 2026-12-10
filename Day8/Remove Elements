@@ -1,0 +1,5 @@
+n = int(input())
+l = list(map(int, input().split()))
+p = int(input())
+res = [i for i in l if i != p]
+print(*res)
