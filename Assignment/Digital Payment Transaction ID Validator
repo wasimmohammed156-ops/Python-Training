@@ -1,0 +1,15 @@
+n = input()
+total = 0
+even = 0
+for i in n:
+    digit = int(i)
+    total += digit
+    if digit % 2 == 0:
+        even += 1
+if (len(n) == 6 and
+    total % 3 == 0 and
+    n[0] != n[-1] and
+    even >= 2):
+    print("Valid Transaction ID")
+else:
+    print("Invalid Transaction ID")
