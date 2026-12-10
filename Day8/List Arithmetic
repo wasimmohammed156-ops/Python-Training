@@ -1,0 +1,9 @@
+l=list(map(int,input().split()))
+s=0
+s1=1
+for num in l:
+  s+=num
+print(s)
+for num in l:
+  s1*=num
+print(s1)
