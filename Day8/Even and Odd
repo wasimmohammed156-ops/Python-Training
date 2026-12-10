@@ -1,0 +1,12 @@
+n=int(input())
+l=list(map(int,input().split()))
+e=[x for x in l if x%2==0]
+o=[x for x in l if x%2!=0]
+if e:
+  print("Even:",*e)
+else:
+  print("Even: NONE")
+if o:
+  print("Odd:",*o)
+else:
+  print("Odd: NONE")
