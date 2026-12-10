@@ -1,0 +1,29 @@
+total = 0
+items = 0
+while True:
+    choice = int(input())
+    if choice == 1:
+        total += 120
+        items += 1
+    elif choice == 2:
+        total += 250
+        items += 1
+    elif choice == 3:
+        total += 100
+        items += 1
+    elif choice == 4:
+        total += 80
+        items += 1
+    elif choice == 5:
+        break
+    else:
+        print("Invalid Choice")
+if total > 500:
+    discount = total * 0.10
+else:
+    discount = 0
+final = total - discount
+print("Total Items:", items)
+print("Total Bill:", total)
+print("Discount:", int(discount))
+print("Final Bill:", int(final))
