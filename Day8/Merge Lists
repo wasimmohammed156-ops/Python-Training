@@ -1,0 +1,5 @@
+n, m = map(int, input().split())
+l1 = list(map(int, input().split())) if n > 0 else []
+l2 = list(map(int, input().split())) if m > 0 else []
+res = l1 + l2
+print(*res)
